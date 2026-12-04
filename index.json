@@ -80,6 +80,25 @@
       "sha256": "efb1c1a26bbaef0d6659398ba837e2ae44a9508d00f73d255c8c70a802543d9f"
     },
     {
+      "id": "wavedash.github-repo",
+      "name": "GitHub (repository)",
+      "version": "1.0.0",
+      "author": "WaveDash",
+      "description": {
+        "en": "Tracks a GitHub repository: stars, forks, watchers, open issues and downloads per release. With an optional token: visits and clones over the last 14 days.",
+        "fr": "Suit un dépôt GitHub : étoiles, forks, abonnés, tickets ouverts et téléchargements par version. Avec un jeton facultatif : visites et clones des 14 derniers jours."
+      },
+      "permissions": {
+        "network": [
+          "api.github.com"
+        ],
+        "folder": false
+      },
+      "file": "packages/wavedash.github-repo-1.0.0.wdsh",
+      "size": 3466,
+      "sha256": "52ce8d35fb03bb426b692d4c04f353067d493d2f7d5e232db764b23bfab9b1a0"
+    },
+    {
       "id": "wavedash.tiktok-profile",
       "name": "TikTok (public profile)",
       "version": "1.0.1",

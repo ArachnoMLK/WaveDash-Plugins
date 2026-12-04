@@ -1,0 +1,48 @@
+{
+  "wdsh": 1,
+  "id": "wavedash.github-repo",
+  "name": "GitHub (repository)",
+  "version": "1.0.0",
+  "author": "WaveDash",
+  "description": {
+    "en": "Tracks a GitHub repository: stars, forks, watchers, open issues and downloads per release. With an optional token: visits and clones over the last 14 days.",
+    "fr": "Suit un dépôt GitHub : étoiles, forks, abonnés, tickets ouverts et téléchargements par version. Avec un jeton facultatif : visites et clones des 14 derniers jours."
+  },
+  "permissions": { "network": ["api.github.com"], "folder": false },
+  "inputs": [
+    {
+      "key": "repo",
+      "type": "text",
+      "required": true,
+      "placeholder": "owner/name",
+      "label": { "en": "Repository", "fr": "Dépôt" },
+      "help": { "en": "owner/name, or the link of its GitHub page.", "fr": "propriétaire/nom, ou le lien de sa page GitHub." }
+    }
+  ],
+  "secrets": [
+    {
+      "key": "token",
+      "label": { "en": "GitHub token (optional)", "fr": "Jeton GitHub (facultatif)" },
+      "help": {
+        "en": "Only for visits and clones of your own repositories. GitHub › Settings › Developer settings › Fine-grained tokens, with the Administration permission set to read-only.",
+        "fr": "Seulement pour les visites et les clones de tes propres dépôts. GitHub › Settings › Developer settings › Fine-grained tokens, avec la permission Administration en lecture seule."
+      }
+    }
+  ],
+  "metrics": [
+    { "key": "stars", "label": { "en": "Stars", "fr": "Étoiles" }, "primary": true },
+    { "key": "downloads", "label": { "en": "Downloads", "fr": "Téléchargements" } },
+    { "key": "downloads_latest", "label": { "en": "Downloads, latest release", "fr": "Téléchargements, dernière version" } },
+    { "key": "forks", "label": "Forks" },
+    { "key": "watchers", "label": { "en": "Watchers", "fr": "Abonnés" } },
+    { "key": "issues", "label": { "en": "Open issues and PRs", "fr": "Tickets et PR ouverts" } },
+    { "key": "views_14d", "label": { "en": "Views, 14 days", "fr": "Vues sur 14 jours" } },
+    { "key": "visitors_14d", "label": { "en": "Visitors, 14 days", "fr": "Visiteurs sur 14 jours" } },
+    { "key": "clones_14d", "label": { "en": "Clones, 14 days", "fr": "Clones sur 14 jours" } }
+  ],
+  "itemColumns": [
+    { "key": "downloads", "label": { "en": "Downloads", "fr": "Téléchargements" } },
+    { "key": "files", "label": { "en": "Files", "fr": "Fichiers" } }
+  ],
+  "refreshMinutes": 60
+}
